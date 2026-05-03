@@ -11,7 +11,7 @@
     tmux split-window -h -p 45
 
     # Ajusta layout automaticamente (isso é o segredo)
-    tmux select-layout landed
+    tmux select-layout main-horizontal
    # tmmux resize-pane -t 0 -y 0
     # --- COMANDOS EM CADA PANE ---
 
@@ -19,7 +19,7 @@
     tmux send-keys -t 0.0 "sleep 0.5s; printf ' \n \n \n \n \n '; clear;  fastfetch; sleep infinity" C-m
 
     # Pane inferior esquerda
-    tmux send-keys -t 0.1 "python" C-m
+    tmux send-keys -t 0.1 "python test.py" C-m
 
     # Pane inferior meio
     tmux send-keys -t 0.2 "sleep 0.5s; clear && cd ~ && ls" C-m
